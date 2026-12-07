@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Home</h2>
+<img class="banner" src="/static/banner.png" alt="Message board banner">
+
+{% for message in messages %}
+<article data-message-id="{{ message.id }}">
+  <p>{{ message.body }}</p>
+  <p class="byline">
+    {{ message.username }} (age {{ message.age }}) &middot;
+    <time datetime="{{ message.created_at }}">{{ message.readable_time }}</time>
+  </p>
+</article>
+{% else %}
+<p>No messages yet.</p>
+{% endfor %}
+{% endblock %}

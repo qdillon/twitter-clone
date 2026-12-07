@@ -1,0 +1,45 @@
+/* Add shared styles for your message board. */
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1rem;
+  line-height: 1.5;
+}
+
+header {
+  border-bottom: 2px solid #1d9bf0;
+  margin-bottom: 1rem;
+}
+
+nav a {
+  margin-right: 1rem;
+  color: #1d9bf0;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+article {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+}
+
+article p {
+  margin: 0.25rem 0;
+}
+
+.byline, time {
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.banner {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
